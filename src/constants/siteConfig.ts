@@ -15,7 +15,7 @@ export const siteConfig = {
   description: "QAエンジニアの視点と、デザイン・Web・アプリづくりの実践をまとめたポートフォリオ。",
   url: "https://yuzumaru-works.com",
   ogImage: "/ogp.jpg",
-  keywords: ["QA Engineer", "ポートフォリオ", "Web制作", "Next.js", "LINEスタンプ", "たびのしおり", "ゆずまる", "Yuzumaru"],
+  keywords: ["QA Engineer", "ポートフォリオ", "Web制作", "Next.js", "LINEスタンプ", "たびのしおり", "SeaAudioWorks", "ゆずまる", "Yuzumaru"],
   googleAnalyticsId: "G-XXXXXXXXXX",
   sns: {
     x: "https://x.com/YuzumaruWorks",
@@ -36,6 +36,12 @@ export const siteConfig = {
       label: "Web",
       title: "Webサイト",
       description: "知人の教室サイトを、公開後も季節に合わせて整えています。",
+    },
+    {
+      id: "music",
+      label: "Music",
+      title: "音楽レーベル",
+      description: "AIアーティストの楽曲を制作・販売する音楽レーベル「SeaAudioWorks」の活動です。",
     },
     {
       id: "systems",
@@ -69,6 +75,15 @@ export const siteConfig = {
     image: "/works/tabi-shiori-pc.jpg",
     imageMobile: "/works/tabi-shiori-sp.jpg",
     imageSamples: "/works/tabi-shiori-samples.jpg",
+  },
+  seaAudioWorks: {
+    name: "SeaAudioWorks",
+    catchphrase: "海のように深く、音のように自由に。",
+    category: "Music / 公開",
+    description:
+      "生成AIを相棒に、AIアーティストの楽曲を制作・販売している個人の音楽レーベルです。",
+    url: "https://music.yuzumaru-works.com/",
+    boothUrl: "https://seaaudioworks.booth.pm/",
   },
   stampSeries: [
     {
