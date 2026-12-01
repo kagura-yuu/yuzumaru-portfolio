@@ -16,11 +16,11 @@ export const WorksOverview = () => {
             やってきたこと
           </h2>
           <p className="mx-auto mt-4 max-w-2xl text-sm leading-relaxed text-gray-600">
-            制作は Design / Web / App に分けてまとめています。
+            制作は Design / Web / Music / App に分けてまとめています。
             依頼を募集するページではなく、これまで形にしてきたものの記録です。
           </p>
         </div>
-        <div className="grid grid-cols-1 gap-4 md:grid-cols-3 md:gap-6">
+        <div className="grid grid-cols-1 gap-4 md:grid-cols-2 md:gap-6 lg:grid-cols-4">
           {siteConfig.categories.map((category) => (
             <a
               key={category.id}
