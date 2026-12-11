@@ -61,7 +61,7 @@ export const MusicSection = () => {
             ))}
           </div>
 
-          <div className="relative grid grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,1fr)_340px] xl:grid-cols-[minmax(0,1fr)_400px]">
+          <div className="relative grid grid-cols-1 items-center gap-10 lg:grid-cols-[minmax(0,1fr)_320px] lg:gap-8 xl:grid-cols-[minmax(0,1fr)_400px] xl:gap-10">
             <div className="space-y-6">
               <div className="flex items-center gap-3">
                 <span className="rounded-full border border-[rgba(201,162,39,0.35)] bg-white/5 px-3 py-1 text-xs font-bold text-[#e9cf7a]">
@@ -106,7 +106,7 @@ export const MusicSection = () => {
               </div>
             </div>
 
-            <div className="grid grid-cols-2 gap-4 md:gap-5">
+            <div className="mx-auto grid w-full max-w-lg grid-cols-2 gap-4 md:gap-5 lg:max-w-none">
               {label.jackets.map((jacket) => (
                 <figure key={jacket.title} className="min-w-0">
                   {/* レーベルサイト本番の実物を参照する外部画像のため、next/imageではなく素のimg */}
@@ -123,7 +123,7 @@ export const MusicSection = () => {
                     <span className="block text-xs font-bold tracking-wide text-[#e9cf7a]">
                       {jacket.artist}
                     </span>
-                    <span className="mt-1 block text-sm font-bold leading-snug text-[#eef1f8]">
+                    <span className="mt-1 block whitespace-nowrap text-[11px] font-bold leading-snug min-[400px]:text-xs md:text-sm lg:text-xs xl:text-sm text-[#eef1f8]">
                       『{jacket.title}』
                     </span>
                   </figcaption>
