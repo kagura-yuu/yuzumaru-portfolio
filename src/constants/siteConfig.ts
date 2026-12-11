@@ -78,11 +78,13 @@ export const siteConfig = {
   },
   seaAudioWorks: {
     name: "SeaAudioWorks",
-    catchphrase: "海のように深く、音のように自由に。",
+    catchphrase: "海のように深く、星空のように輝くステージを。",
     category: "Music / 公開",
     description:
-      "生成AIを相棒に、AIアーティストの楽曲を制作・販売している個人の音楽レーベルです。",
+      "生成AIを相棒に、AIアーティストの楽曲を制作・販売している個人の音楽レーベルです。12星座のAIアイドル「アストロメリア」と、仏教×EDMの「空音 KU-ON」。発売中の2枚・全9曲を、登録なしで試聴できます。作品はWAVマスター＋MP3＋歌詞カード＋ジャケットのダウンロード販売です。",
+    notice: "2026年12月31日、2ndアルバム2枚を同時発売予定です。",
     url: "https://music.yuzumaru-works.com/",
+    listenUrl: "https://music.yuzumaru-works.com/#listen",
     boothUrl: "https://seaaudioworks.booth.pm/",
   },
   stampSeries: [
