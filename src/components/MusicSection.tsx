@@ -41,14 +41,16 @@ export const MusicSection = () => {
 
           <p className="text-sm leading-loose text-slate-200 md:text-base">{label.description}</p>
 
+          <p className="text-sm font-bold text-amber-200 md:text-base">{label.notice}</p>
+
           <div className="flex flex-wrap gap-4 pt-2">
             <a
-              href={label.url}
+              href={label.listenUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full bg-amber-400 px-6 py-3 font-bold text-[#0a1f3c] shadow-lg transition-colors hover:bg-amber-300"
             >
-              レーベルサイトを見る <FaExternalLinkAlt className="text-xs" />
+              全9曲を試聴する <FaExternalLinkAlt className="text-xs" />
             </a>
             <a
               href={label.boothUrl}
@@ -56,7 +58,7 @@ export const MusicSection = () => {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full border border-white/40 px-6 py-3 font-bold text-white transition-colors hover:bg-white/10"
             >
-              BOOTHで楽曲を見る <FaExternalLinkAlt className="text-xs" />
+              BOOTHショップ <FaExternalLinkAlt className="text-xs" />
             </a>
           </div>
         </div>
