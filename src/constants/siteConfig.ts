@@ -86,6 +86,20 @@ export const siteConfig = {
     url: "https://music.yuzumaru-works.com/",
     listenUrl: "https://music.yuzumaru-works.com/#listen",
     boothUrl: "https://seaaudioworks.booth.pm/",
+    // 発売中の1st 2枚のみ。画像はレーベルサイト本番の実物を参照する
+    // （差し替えがレーベル側1か所で済む代わり、あちらのパス変更に追随が要る）。
+    jackets: [
+      {
+        artist: "アストロメリア",
+        title: "星結びのプロローグ",
+        image: "https://music.yuzumaru-works.com/assets/jacket_astromeria.jpg",
+      },
+      {
+        artist: "空音 KU-ON",
+        title: "色即是空",
+        image: "https://music.yuzumaru-works.com/assets/jacket_kuon.jpg",
+      },
+    ],
   },
   stampSeries: [
     {
